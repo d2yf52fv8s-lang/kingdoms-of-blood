@@ -4,6 +4,53 @@
 :root{--bg:#100d10;--panel:#1b171b;--panel2:#251e22;--line:#49353b;--gold:#c6a36a;--bone:#e9dfd1;--muted:#a99a98;--red:#a8484d;--green:#829b76;--blue:#8299a9}
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -15%,#38242a 0,#171216 46%,#0d0b0e 100%);color:var(--bone);font:15px/1.45 Georgia,serif;min-height:100vh}button{font:600 11px Arial,sans-serif;letter-spacing:.13em;text-transform:uppercase;color:var(--bone);background:linear-gradient(#744047,#47272e);border:1px solid #98656a;padding:12px 15px;cursor:pointer}button:disabled{opacity:.35;cursor:default}button.secondary{background:#2b2429;border-color:#59474d}button.gold{background:linear-gradient(#80663e,#4d3a25);border-color:#b8955d;color:#fff0d2}.wrap{max-width:1240px;margin:auto;padding:0 18px 30px}.mast{display:flex;align-items:center;justify-content:space-between;padding:18px 0;border-bottom:1px solid #49343b;gap:12px}.brand small,.eyebrow{font:10px Arial,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}h1{margin:2px 0 0;font-size:clamp(23px,4vw,36px);letter-spacing:.12em;text-transform:uppercase;color:#e8d7bd;text-shadow:0 4px 20px #c05c5433}.chapter{text-align:right;color:var(--muted);font:11px/1.6 Arial,sans-serif;letter-spacing:.1em}.resources{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}.resource{background:#211b20;border:1px solid var(--line);padding:7px 11px;color:#d6c7b6;font:11px Arial,sans-serif}.resource b{color:var(--gold);margin-left:5px}.nav{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:14px}.nav button{padding:9px 12px;background:#211b20;border-color:#44343a;color:#b8a9a5}.nav button.active{background:#56333a;border-color:#a66c65;color:#f4e5d5}.layout{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:14px}.panel{background:linear-gradient(145deg,#211b20,#171317);border:1px solid var(--line);box-shadow:0 16px 50px #0005;padding:16px;min-width:0}.panel h2{font-size:18px;color:#e3cfb1;margin:0 0 12px;padding-bottom:9px;border-bottom:1px solid #49373d}.panel h3{font-size:14px;color:var(--gold);margin:14px 0 7px}.muted{color:var(--muted)}.small{font:11px/1.5 Arial,sans-serif;color:var(--muted)}.story{font-size:16px;line-height:1.65;color:#d9ccc0}.story strong{color:#e5c48a}.banner{padding:16px;background:linear-gradient(110deg,#34232a,#211b20);border:1px solid #63434a;margin-bottom:14px}.banner .eyebrow{margin-bottom:5px}.mission-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.mission{border:1px solid #4d3940;background:#211b20;padding:12px;min-height:150px;display:flex;flex-direction:column}.mission.current{border-color:var(--gold);box-shadow:inset 0 0 0 1px #c6a36a33}.mission.locked{opacity:.45}.mission h3{margin:0 0 5px;color:#e7d3b4}.mission p{font:12px/1.5 Arial,sans-serif;color:#b9ada8;flex:1}.tag{font:9px Arial,sans-serif;letter-spacing:.15em;text-transform:uppercase;color:var(--gold)}.map{width:100%;display:block;border:1px solid #554249;background:#17191a;touch-action:manipulation}.battlebar{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px}.battlebar .phase{font:11px Arial,sans-serif;letter-spacing:.15em;text-transform:uppercase;color:var(--gold)}.battle-actions{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-top:10px}.battle-actions button{width:100%;padding:11px 5px}.unit{padding:9px 10px;background:#272127;border:1px solid #493a40;margin:7px 0;cursor:pointer}.unit.selected{border-color:var(--gold);box-shadow:inset 3px 0 var(--gold)}.unit.dead{opacity:.35}.unithead{display:flex;justify-content:space-between;font-weight:bold;font-size:13px}.hp{height:5px;background:#100e12;margin:7px 0 4px}.hp i{display:block;height:100%;background:linear-gradient(90deg,#78383c,#c65d57)}.unitmeta{font:10px Arial,sans-serif;color:var(--muted)}.log{font:11px/1.6 Arial,sans-serif;color:#bdb0aa;max-height:190px;overflow:auto;background:#100e12;border:1px solid #3e3036;padding:10px}.log div{padding:2px 0;border-bottom:1px solid #ffffff08}.side-actions{display:grid;grid-template-columns:1fr 1fr;gap:7px}.side-actions button{padding:10px 4px}.event{border:1px solid #78534b;background:#292027;padding:16px;margin:12px 0}.event h3{font-size:19px;margin:0 0 8px;color:#e8d3b3}.event p{color:#c9bbb2;line-height:1.6}.event button{width:100%;margin-top:7px}.statrow{display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px solid #ffffff0b;font:12px Arial,sans-serif}.empty{text-align:center;padding:35px 10px;color:var(--muted)}footer{text-align:center;padding:22px 0;color:#77696c;font:9px Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase}
 @media(max-width:850px){.layout{grid-template-columns:1fr}.mission-grid{grid-template-columns:1fr}.sidepanel{display:grid;grid-template-columns:1fr 1fr;gap:12px}.sidepanel section{min-width:0}}@media(max-width:520px){.wrap{padding:0 10px 20px}.mast{align-items:flex-start}.chapter{font-size:9px}.panel{padding:12px}.sidepanel{display:block}.battle-actions{grid-template-columns:1fr 1fr}.resources{gap:5px}.resource{padding:6px 8px}}
+
+/* VERSION 0.4 — visual rebuild */
+:root{--bg:#090a0d;--panel:#14171b;--panel2:#1d2024;--line:#66513a;--gold:#d6ae68;--bone:#f0e6d4;--muted:#a69b8d;--red:#a7433d;--green:#8a9b76;--blue:#8299a9}
+body{background:radial-gradient(ellipse at 50% -18%,#59402c 0,#211b1b 25%,#0d1014 68%,#07080a 100%);font-family:Georgia,serif}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.12;background-image:repeating-linear-gradient(0deg,transparent 0 3px,#fff 4px,transparent 5px);mix-blend-mode:soft-light;z-index:0}
+.wrap{position:relative;max-width:1380px;padding:0 22px 38px}
+.mast{padding:24px 4px 20px;border-bottom:1px solid #92734a;position:relative}
+.mast:after{content:"✦  THE ASHEN CROWN  ✦";position:absolute;bottom:-8px;left:50%;transform:translateX(-50%);background:#171414;padding:0 16px;color:#d6ae68;font:9px Arial;letter-spacing:.28em;white-space:nowrap}
+.brand small,.eyebrow{color:#d9b56f;letter-spacing:.3em}
+h1{font-size:clamp(28px,5vw,52px);letter-spacing:.17em;color:#f4e4c8;text-shadow:0 3px 0 #4b3024,0 0 32px #d69a4b55}
+.chapter{font-size:10px;letter-spacing:.2em;line-height:1.9}
+.resources{margin:22px 0 14px;gap:9px}
+.resource{background:linear-gradient(135deg,#29241f,#17191c);border:1px solid #68553d;padding:9px 14px;letter-spacing:.12em;font-size:10px;box-shadow:inset 0 1px #ffffff0b,0 5px 15px #0005}
+.resource b{color:#edc77d;font-size:13px}
+.nav{gap:8px;margin:0 0 18px}
+.nav button{padding:11px 18px;background:#171a1e;border:1px solid #554838;color:#c8b99f}
+.nav button.active{background:linear-gradient(180deg,#80613a,#443222);border-color:#e0b86d;color:#fff1d3;box-shadow:0 0 18px #d6ae6822}
+.panel{background:linear-gradient(145deg,#1c1e20f5,#111418f7);border:1px solid #6b563b;box-shadow:0 18px 45px #0009,inset 0 1px #ffffff0b;padding:20px}
+.panel h2{font-size:19px;letter-spacing:.08em;text-transform:uppercase;color:#f0d9ad;border-bottom:1px solid #725b3c}
+.panel h3{color:#d8b36e;letter-spacing:.05em}
+.banner{position:relative;overflow:hidden;min-height:210px;padding:28px 30px;margin:0 0 18px;border:1px solid #8d6b43;background:radial-gradient(ellipse at 78% 50%,#86502d66,transparent 36%),linear-gradient(110deg,#30211d,#17191c 68%,#2c201a);box-shadow:0 18px 45px #0008}
+.banner:after{content:"♜";position:absolute;right:5%;top:50%;transform:translateY(-50%);font-size:clamp(130px,24vw,250px);line-height:1;color:#d5a35a20;text-shadow:0 0 45px #d5a35a22;pointer-events:none}
+.banner .story{position:relative;z-index:1;max-width:760px;font-size:clamp(16px,2vw,20px);line-height:1.75;color:#e4d5c0}
+.mission-grid{gap:12px}
+.mission{position:relative;overflow:hidden;min-height:220px;padding:17px;background:linear-gradient(155deg,#302923,#191b1d 62%,#111417);border:1px solid #6c5538;box-shadow:inset 0 1px #ffffff10,0 9px 22px #0005}
+.mission:before{content:"";position:absolute;right:-15px;top:10px;width:110px;height:110px;border:1px solid #d4ac6530;transform:rotate(45deg);box-shadow:0 0 0 10px #d4ac6508,0 0 0 20px #d4ac6505}
+.mission.current{border-color:#dfb66d;box-shadow:inset 0 0 0 1px #dfb66d55,0 0 24px #d6ae6820}
+.mission.locked{filter:grayscale(.7);opacity:.48}
+.mission h3{font-size:19px;color:#f0dfc0;position:relative}
+.mission p{font:12px/1.65 Arial,sans-serif;color:#c2b5a4}
+.tag{color:#e3b96e;letter-spacing:.2em}
+button{border-radius:2px;box-shadow:inset 0 1px #ffffff20,0 4px 10px #0005;transition:filter .15s,transform .15s}
+button:not(:disabled):active{transform:translateY(1px);filter:brightness(1.2)}
+button:not(:disabled):hover{filter:brightness(1.16)}
+button.secondary{background:linear-gradient(#343536,#1b1e20);border-color:#77654c}
+button.gold{background:linear-gradient(#b48a4b,#65472b);border-color:#e0bd78}
+.story{color:#dfd1be}
+.statrow{border-color:#ffffff16;padding:10px 2px}
+.unit{background:linear-gradient(100deg,#292720,#171a1e);border-color:#554b3c;padding:11px}
+.unit.selected{border-color:#e0b86d;box-shadow:inset 3px 0 #e0b86d,0 0 16px #d6ae681c}
+.map{border:1px solid #92734a;box-shadow:0 8px 28px #0009;background:#151a1c}
+.battlebar .phase{font-size:12px;letter-spacing:.22em}
+.log{background:#0b0e11;border-color:#4f4436;color:#d2c4ae}
+.event{background:linear-gradient(130deg,#3a2921,#1a1c1e);border-color:#b18a51}
+footer{color:#9b886d;letter-spacing:.28em}
+@media(max-width:700px){.wrap{padding:0 10px 24px}.mast{padding:20px 2px 18px}.chapter{max-width:105px;font-size:8px}.banner{min-height:230px;padding:22px 18px}.banner:after{right:-2%;top:58%;font-size:150px}.mission-grid{grid-template-columns:1fr}.mission{min-height:180px}.panel{padding:14px}.resources{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.resource{padding:8px 9px}.nav button{flex:1;padding:10px 5px;font-size:9px}}
+
 </style></head><body><div class="wrap">
 <header class="mast"><div class="brand"><small>Campaign of the Ashen Crown</small><h1>Kingdoms of Blood</h1></div><div class="chapter">THE BLACK OATH<br><span style="color:var(--gold)">A DARK FANTASY CAMPAIGN</span></div></header>
 <div class="resources" id="resources"></div><nav class="nav" id="nav"></nav><div id="app"></div><footer>THE ASHEN CROWN · A TACTICAL CAMPAIGN · AUTOSAVES ON THIS DEVICE</footer></div>
